@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f2942" />
+  <meta name="description" content="서초구 싱크대·하수구·배수관 막힘 뚫음 전문 출장 안내 및 서초구 현장 사진 모음. 빠른 전화 연결(010-7714-3650), 카카오톡, 당근마켓, 중고나라, 서비스·AI 안내 링크 모음." />
+  <title>서초구 배관해결 | 서초구 싱크대·하수구·배수관 막힘 출장 (010-7714-3650)</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <!-- 상단 고정 내비게이션 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="서초구 배관해결 홈으로 이동">
+        <span class="brand-badge">서초구 24시 출장</span>
+        <span class="brand-name">서초구 배관해결</span>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#work-gallery">서초구 현장사진</a>
+        <a href="#quick-channels">상담·채널</a>
+        <a href="#service-info">서초구 서비스안내</a>
+        <a href="#ai-guide">제미나이·정보</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:010-7714-3650" class="btn-call-top" aria-label="서초구 출장 010-7714-3650 전화 연결">
+          <span class="call-dot"></span>
+          <span>010-7714-3650</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggleBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 모바일 드로어 메뉴 -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#work-gallery" class="drawer-link">서초구 현장 작업사진 (3장)</a>
+      <a href="#quick-channels" class="drawer-link">전화·카톡·당근·중고나라</a>
+      <a href="#service-info" class="drawer-link">서초구 막힘 해결 서비스 안내</a>
+      <a href="#ai-guide" class="drawer-link">제미나이(Gemini) 정보</a>
+      <a href="tel:010-7714-3650" class="drawer-call-btn">서초구 바로 전화 걸기: 010-7714-3650</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 메인 히어로: 서초구 하수구 작업사진 크게 배치 + 010-7714-3650 오버레이 및 메인 액션 -->
+    <section class="hero-section" aria-label="서초구 메인 현장 사진 및 긴급 연락처">
+      <div class="container hero-grid">
+        <div class="hero-photo-stage" id="heroStage">
+          <div class="hero-photo-frame">
+            <picture id="heroPicture">
+              <source id="heroSourceWebp" srcset="./assets/images/photo-1-high-pressure.webp" type="image/webp" />
+              <img
+                id="heroMainImg"
+                src="./assets/images/photo-1-high-pressure.jpg"
+                alt="서초구 싱크대 및 하수구 배관 막힘 뚫음 작업 현장 사진 - 010-7714-3650"
+                width="1200"
+                height="896"
+                loading="eager"
+              />
+            </picture>
+            <div class="hero-photo-scrim" aria-hidden="true"></div>
+
+            <!-- 사진 위 연락처(010-7714-3650) 강조 뱃지 -->
+            <div class="photo-phone-overlay">
+              <span class="overlay-label">서초구 막힘 출장 직통 연락처</span>
+              <a href="tel:010-7714-3650" class="overlay-phone-number" aria-label="010-7714-3650으로 전화하기">
+                010-7714-3650
+              </a>
+              <span class="overlay-sub" id="heroPhotoCaption">1/3 · 서초구 고압세척 배관 작업 현장</span>
+            </div>
+
+            <!-- 좌우 슬라이드 버튼 -->
+            <button type="button" class="stage-nav prev" id="prevHeroBtn" aria-label="이전 서초구 현장 사진 보기">‹</button>
+            <button type="button" class="stage-nav next" id="nextHeroBtn" aria-label="다음 서초구 현장 사진 보기">›</button>
+          </div>
+
+          <!-- 3장 전환 썸네일 바 -->
+          <div class="hero-thumb-strip" role="tablist" aria-label="서초구 메인 현장 사진 3장 선택">
+            <button type="button" class="hero-thumb active" data-index="0" aria-selected="true">
+              <img src="./assets/images/photo-1-high-pressure.webp" alt="서초구 고압세척 작업 사진 썸네일" />
+              <span>1. 서초구 고압세척 현장</span>
+            </button>
+            <button type="button" class="hero-thumb" data-index="1" aria-selected="false">
+              <img src="./assets/images/photo-2-sink-camera.webp" alt="서초구 싱크대 배수관 작업 사진 썸네일" />
+              <span>2. 서초구 싱크대·내시경</span>
+            </button>
+            <button type="button" class="hero-thumb" data-index="2" aria-selected="false">
+              <img src="./assets/images/photo-3-manhole-jetting.webp" alt="서초구 맨홀 하수구 작업 사진 썸네일" />
+              <span>3. 서초구 맨홀·하수구</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-copy-card">
+          <p class="hero-kicker">서초구 싱크대 · 하수구 · 배수관 막힘 뚫음</p>
+          <h1 class="hero-title">
+            서초구 막힌 배수관·하수구<br />
+            <span class="accent-text">현장 장비로 시원하게</span> 뚫어드립니다
+          </h1>
+          <p class="hero-desc">
+            서초구(서초·반포·잠원·방배·양재·내곡동 일대) 가정 싱크대·세면대·욕실 하수구부터 상가·주택 배수관과 맨홀 막힘까지 현장 상황에 맞춰 대응합니다.
+            사진 속 번호 <strong>010-7714-3650</strong>으로 바로 연결하거나 카톡·당근마켓·중고나라 채널로 문의해 주세요.
+          </p>
+
+          <div class="hero-phone-box">
+            <div class="phone-box-text">
+              <span class="phone-caption">서초구 실시간 상담 및 출장 문의</span>
+              <strong class="phone-big">010-7714-3650</strong>
+            </div>
+            <button type="button" class="btn-copy-num" id="copyPhoneBtn" data-phone="010-7714-3650">
+              번호 복사
+            </button>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="tel:010-7714-3650" class="btn-primary-call">
+              📞 서초구 전화연결 (010-7714-3650)
+            </a>
+            <a href="#quick-channels" class="btn-secondary-channels">
+              카톡 · 당근 · 중고나라 보기
+            </a>
+          </div>
+
+          <ul class="hero-highlights">
+            <li><strong>서초구 싱크대·하수구</strong> 기름때·이물질 통수 및 배관 점검</li>
+            <li><strong>서초구 고압세척·맨홀</strong> 외부 배수관로 및 하수구 세척 작업</li>
+            <li><strong>PC·모바일 완벽 지원</strong> 깃허브 페이지(GitHub Pages) 즉시 배포 구조</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3개 서초구 현장 작업사진 전체 보기 및 확대(라이트박스) 갤러리 -->
+    <section class="section-block gallery-section" id="work-gallery" aria-labelledby="galleryHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">서초구 현장 작업 사진 3종</span>
+            <h2 id="galleryHeading">서초구 실제 배관·하수구 작업 현장 사진</h2>
+          </div>
+          <p class="section-sub">
+            서초구 현장 사진을 클릭하면 크게 볼 수 있으며, 메인 큰 화면과 연동되어 010-7714-3650 연락처가 함께 표시됩니다.
+          </p>
+        </div>
+
+        <div class="photo-cards-grid" id="photoCardsGrid">
+          <article class="photo-card" data-photo-index="0">
+            <div class="photo-card-media">
+              <img
+                src="./assets/images/photo-1-high-pressure.webp"
+                alt="서초구 고압세척 배관 작업 현장 - 010-7714-3650"
+                loading="lazy"
+              />
+              <span class="card-phone-tag">010-7714-3650</span>
+            </div>
+            <div class="photo-card-body">
+              <span class="photo-badge">서초구 고압세척 · 배관해결</span>
+              <h3>서초구 고압세척 배관 작업 현장</h3>
+              <p>서초구 도로변 및 상가 앞 배수구·배관 고압세척 장비 투입 작업 모습입니다.</p>
+              <div class="card-actions">
+                <button type="button" class="btn-sm-view" data-lightbox-index="0">크게 보기</button>
+                <a href="tel:010-7714-3650" class="btn-sm-call">전화 문의</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="photo-card" data-photo-index="1">
+            <div class="photo-card-media">
+              <img
+                src="./assets/images/photo-2-sink-camera.webp"
+                alt="서초구 싱크대 배수관 내시경·통수 작업 - 010-7714-3650"
+                loading="lazy"
+              />
+              <span class="card-phone-tag">010-7714-3650</span>
+            </div>
+            <div class="photo-card-body">
+              <span class="photo-badge">서초구 싱크대 · 배관내시경</span>
+              <h3>서초구 싱크대 배수관 내시경·통수 작업</h3>
+              <p>서초구 아파트·주택 주방 싱크대 하부 배수관 막힘 진단 및 전동 통수·모니터 확인 현장입니다.</p>
+              <div class="card-actions">
+                <button type="button" class="btn-sm-view" data-lightbox-index="1">크게 보기</button>
+                <a href="tel:010-7714-3650" class="btn-sm-call">전화 문의</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="photo-card" data-photo-index="2">
+            <div class="photo-card-media">
+              <img
+                src="./assets/images/photo-3-manhole-jetting.webp"
+                alt="서초구 맨홀 및 하수관로 고압 분사 작업 - 010-7714-3650"
+                loading="lazy"
+              />
+              <span class="card-phone-tag">010-7714-3650</span>
+            </div>
+            <div class="photo-card-body">
+              <span class="photo-badge">서초구 하수구 · 맨홀세척</span>
+              <h3>서초구 맨홀 및 하수관로 고압 분사 작업</h3>
+              <p>서초구 하수구 맨홀 내부 고압 물살 분사 및 슬러지·이물질 제거 작업 모습입니다.</p>
+              <div class="card-actions">
+                <button type="button" class="btn-sm-view" data-lightbox-index="2">크게 보기</button>
+                <a href="tel:010-7714-3650" class="btn-sm-call">전화 문의</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 전화연결 · 카카오톡 · 중고나라 · 당근마켓 채널 섹션 -->
+    <section class="section-block channels-section" id="quick-channels" aria-labelledby="channelsHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">서초구 바로 연결 채널</span>
+            <h2 id="channelsHeading">전화 · 카톡 · 중고나라 · 당근마켓</h2>
+          </div>
+          <p class="section-sub">
+            서초구 급한 배수관 막힘은 전화연결(010-7714-3650)이 가장 빠르며, 사진 전송이나 서초구 지역 문의는 카톡·당근마켓·중고나라 채널을 활용할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="channels-grid">
+          <!-- 1. 전화연결 -->
+          <div class="channel-card featured-call">
+            <div class="channel-top">
+              <span class="channel-icon" aria-hidden="true">📞</span>
+              <span class="channel-pill">서초구 가장 빠른 연결</span>
+            </div>
+            <h3>전화연결</h3>
+            <p class="channel-value">010-7714-3650</p>
+            <p class="channel-desc">서초구 싱크대·하수구·배수관 막힘 증상과 동·건물 위치를 말씀해 주시면 출장 안내를 도와드립니다.</p>
+            <div class="channel-btn-row">
+              <a href="tel:010-7714-3650" class="btn-channel-primary">지금 전화 걸기</a>
+              <a href="sms:010-7714-3650" class="btn-channel-ghost">문자 보내기</a>
+            </div>
+          </div>
+
+          <!-- 2. 카카오톡 -->
+          <div class="channel-card">
+            <div class="channel-top">
+              <span class="channel-icon" aria-hidden="true">💬</span>
+              <span class="channel-pill">사진·영상 문의</span>
+            </div>
+            <h3>카카오톡 상담</h3>
+            <p class="channel-value">서초구 카톡 문의 (010-7714-3650)</p>
+            <p class="channel-desc">서초구 현장의 막힌 배수구·싱크대 하부 사진이나 상황을 카톡으로 남겨주시면 확인 후 안내합니다.</p>
+            <div class="channel-btn-row">
+              <button type="button" class="btn-channel-kakao" id="kakaoActionBtn">
+                카톡 상담 안내 열기
+              </button>
+              <button type="button" class="btn-channel-ghost copy-trigger" data-copy="010-7714-3650">
+                연락처 복사
+              </button>
+            </div>
+          </div>
+
+          <!-- 3. 당근마켓 -->
+          <div class="channel-card">
+            <div class="channel-top">
+              <span class="channel-icon" aria-hidden="true">🥕</span>
+              <span class="channel-pill">서초구 동네 생활</span>
+            </div>
+            <h3>당근마켓</h3>
+            <p class="channel-value">서초구 당근 지역 서비스 검색</p>
+            <p class="channel-desc">서초구 배수관·하수구·싱크대 막힘 해결 게시글 및 지역 후기 확인용 채널입니다.</p>
+            <div class="channel-btn-row">
+              <a
+                href="https://www.daangn.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-channel-carrot"
+              >
+                당근마켓 바로가기 ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. 중고나라 -->
+          <div class="channel-card">
+            <div class="channel-top">
+              <span class="channel-icon" aria-hidden="true">🛒</span>
+              <span class="channel-pill">서초구 서비스 등록</span>
+            </div>
+            <h3>중고나라</h3>
+            <p class="channel-value">서초구 중고나라 서비스 안내</p>
+            <p class="channel-desc">서초구 생활·설비·배관 관련 정보 및 등록 내역을 확인할 수 있는 외부 플랫폼 링크입니다.</p>
+            <div class="channel-btn-row">
+              <a
+                href="https://cafe.naver.com/joonggonara"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-channel-secondary"
+              >
+                중고나라 바로가기 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 카카오톡 채널 커스텀 설정 안내 박스 -->
+        <div class="channel-config-banner" id="kakaoInfoPanel" hidden>
+          <div>
+            <strong>서초구 카카오톡 상담 연결 안내</strong>
+            <p id="kakaoDynamicText">
+              연락처 <strong>010-7714-3650</strong>으로 친구추가·문의하시거나, <code>assets/js/main.js</code>의
+              <code>SITE_CONFIG.kakaoUrl</code>에 오픈채팅/카카오채널 링크를 넣으면 버튼 클릭 시 즉시 이동합니다.
+            </p>
+          </div>
+          <button type="button" class="btn-close-banner" id="closeKakaoPanelBtn">닫기</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 서초구 싱크대 · 하수구 · 배수관 막힘 해결 정보 -->
+    <section class="section-block info-section" id="service-info" aria-labelledby="serviceHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">서초구 현장 해결 정보</span>
+            <h2 id="serviceHeading">서초구 싱크대 · 하수구 · 배수관 막힘 안내</h2>
+          </div>
+          <p class="section-sub">
+            서초구 배수관 막힘은 원인과 위치에 따라 통수기, 배관 내시경 확인, 고압세척 등 적합한 장비를 선택해야 재발을 줄일 수 있습니다.
+          </p>
+        </div>
+
+        <div class="info-cards-grid">
+          <article class="info-card">
+            <h3>1. 서초구 싱크대 배수관 막힘</h3>
+            <p>식용유·기름때 응고, 음식물 찌꺼기, 주름관·횡주관 슬러지 누적으로 물이 천천히 빠지거나 역류할 때 발생합니다.</p>
+            <ul>
+              <li>증상: 설거지 물 고임, 배수구 뽀글거림, 악취</li>
+              <li>조치: 배관 상태 점검 후 통수 및 기름때 제거</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>2. 서초구 욕실·베란다·바닥 하수구 막힘</h3>
+            <p>머리카락, 비눗물 찌꺼기, 공사 잔재나 이물질이 트랩 및 하수관 입구에 쌓여 물이 넘치는 경우입니다.</p>
+            <ul>
+              <li>증상: 샤워·세탁 시 물 역류, 바닥 물 고임</li>
+              <li>조치: 트랩·배수관 내부 이물질 제거 및 통수</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>3. 서초구 외부 배수관·맨홀 고압세척</h3>
+            <p>서초구 상가·건물·도로변 하수관로와 맨홀 내부에 묵은 슬러지나 기름 찌꺼기가 굳어 관로 전체 흐름이 막힐 때 진행합니다.</p>
+            <ul>
+              <li>증상: 우수받이·맨홀 수위 상승, 다수 세대 동시 역류</li>
+              <li>조치: 고압세척 장비 및 호스 투입 관로 세척</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 제미나이(Gemini) 정보 및 웹페이지 활용 안내 -->
+    <section class="section-block gemini-section" id="ai-guide" aria-labelledby="geminiHeading">
+      <div class="container">
+        <div class="gemini-box">
+          <div class="gemini-header">
+            <span class="gemini-badge">AI · 제미나이(Gemini) 정보</span>
+            <h2 id="geminiHeading">제미나이(Gemini)로 서초구 현장 안내·문구·페이지 수정하기</h2>
+            <p>
+              본 페이지는 <strong>HTML · CSS · JavaScript</strong> 순수 정적 파일로 구성되어 있어 <strong>GitHub Pages</strong>에 그대로 올리면 PC와 모바일에서 별도 서버 없이 바로 작동합니다.
+              <strong>제미나이(Gemini)</strong>를 활용하면 서초구 맞춤 안내와 코드 관리를 손쉽게 진행할 수 있습니다.
+            </p>
+          </div>
+
+          <div class="gemini-grid">
+            <div class="gemini-item">
+              <h3>서초구 현장 증상 응급 체크 요약</h3>
+              <p>싱크대·하수구 막힘 발생 시 고객에게 안내할 기본 주의사항(무리한 화학약품 혼합 금지, 물 틀어둔 채 방치 자제 등) 초안을 빠르게 정리할 수 있습니다.</p>
+            </div>
+            <div class="gemini-item">
+              <h3>서초구 당근마켓·중고나라·카톡 홍보 문구</h3>
+              <p>서초구 동별·상황별(가정 싱크대, 식당 하수구, 고압세척 출장 등) 안내 문구와 FAQ 답변을 제미나이로 작성해 채널에 활용할 수 있습니다.</p>
+            </div>
+            <div class="gemini-item">
+              <h3>깃허브(GitHub) 코드 유지보수</h3>
+              <p>연락처, 카톡 오픈채팅 링크, 서초구 서비스 문구, 사진 추가 등의 수정 요청을 제미나이에 전달하면 오류 없는 HTML/CSS/JS 코드를 바로 반영할 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="gemini-footer-bar">
+            <span>서초구 직통 상담·출장 문의: <strong>010-7714-3650</strong></span>
+            <div class="gemini-links">
+              <a href="tel:010-7714-3650" class="btn-sm-call">010-7714-3650 전화</a>
+              <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="btn-sm-gemini">
+                제미나이(Gemini) 열기 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>서초구 배관해결</strong>
+        <p>서초구 싱크대 · 하수구 · 배수관 막힘 뚫음 출장 안내</p>
+      </div>
+      <div class="footer-contact">
+        <span>연락처: <a href="tel:010-7714-3650">010-7714-3650</a></span>
+        <span>·</span>
+        <span>서초구 전 지역 / PC·모바일 지원</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 모바일 하단 고정 빠른 액션바 -->
+  <div class="mobile-sticky-bar" role="region" aria-label="서초구 모바일 빠른 연락 바">
+    <a href="tel:010-7714-3650" class="sticky-btn sticky-call">📞 전화 010-7714-3650</a>
+    <button type="button" class="sticky-btn sticky-kakao" id="stickyKakaoBtn">💬 카톡문의</button>
+    <a href="#work-gallery" class="sticky-btn sticky-photo">📷 서초구사진</a>
+  </div>
+
+  <!-- 사진 확대 보기 모달(라이트박스) -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="사진 크게 보기 닫기">✕</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-caption">
+        <div>
+          <span class="lightbox-tag" id="lightboxTag"></span>
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxDesc"></p>
+        </div>
+        <div class="lightbox-actions">
+          <button type="button" class="btn-sm-view" id="lightboxPrevBtn">이전 사진</button>
+          <button type="button" class="btn-sm-view" id="lightboxNextBtn">다음 사진</button>
+          <a href="tel:010-7714-3650" class="btn-sm-call">010-7714-3650 전화</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 복사/안내 토스트 메시지 -->
+  <div class="toast-msg" id="toastMsg" role="status" aria-live="polite" hidden></div>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
