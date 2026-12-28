@@ -1132,3 +1132,183 @@ index.html
     word-break: keep-all;
   }
 </style>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>파주시 하수구·싱크대·배관 24시 긴급 출동 | 키워드 300</title>
+  <meta name="description" content="파주시 운정·금촌·문산·교하·조리·법원·파주읍 싱크대 막힘, 하수구 역류, 화장실·베란다 배관 막힘, 비용·후기·아파트 단지별 24시 긴급 출동 안내." />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #1f2937;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    }
+    #auto-keyword-section {
+      width: 100%;
+      max-width: 1200px;
+      margin: 32px auto;
+      padding: 28px 20px;
+      background: #f8f9fa;
+      border-top: 2px solid #1e3a8a;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .ak-header { text-align: center; margin-bottom: 20px; }
+    .ak-title { font-size: 21px; font-weight: 800; color: #111827; margin: 0 0 8px; }
+    .ak-subtitle { font-size: 14px; color: #4b5563; margin: 0 0 14px; line-height: 1.5; }
+    .ak-call-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #1e3a8a;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 11px 22px;
+      border-radius: 999px;
+    }
+    .ak-call-btn:hover { background: #1d4ed8; }
+    .ak-filter-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 20px 0 16px; }
+    .ak-tab-btn {
+      border: 1px solid #d1d5db;
+      background: #ffffff;
+      color: #374151;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .ak-tab-btn.active { background: #1e3a8a; border-color: #1e3a8a; color: #ffffff; }
+    .ak-keyword-wrap { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+    .ak-kw-item {
+      display: inline-block;
+      padding: 6px 10px;
+      font-size: 12.5px;
+      line-height: 1.3;
+      color: #374151;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      text-decoration: none;
+      word-break: keep-all;
+    }
+    .ak-kw-item:hover { border-color: #2563eb; color: #1d4ed8; background: #eff6ff; }
+    .ak-toggle-wrap { text-align: center; margin-top: 16px; }
+    .ak-toggle-btn {
+      background: transparent;
+      border: 1px solid #9ca3af;
+      color: #374151;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .ak-hidden-kw { display: none; }
+    @media (max-width: 640px) {
+      #auto-keyword-section { margin: 16px auto; padding: 20px 14px; }
+      .ak-call-btn { width: 100%; }
+      .ak-keyword-wrap { justify-content: flex-start; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <section id="auto-keyword-section" aria-label="파주시 하수구 싱크대 배관 키워드 300">
+    <div class="ak-header">
+      <h1 class="ak-title">파주시 24시 하수구·싱크대·배관 긴급 출동</h1>
+      <p class="ak-subtitle">운정·금촌·문산·교하·조리·법원·파주읍 증상·동네·단지별 검색 키워드를 선택하시면 바로 전화 상담으로 연결됩니다.</p>
+      <a href="tel:010-7714-3650" class="ak-call-btn">📞 24시 긴급 출동 상담: 010-7714-3650</a>
+    </div>
+
+    <div class="ak-filter-bar" id="ak-filter-bar"></div>
+    <div class="ak-keyword-wrap" id="ak-keyword-list"></div>
+    <div class="ak-toggle-wrap" id="ak-toggle-wrap">
+      <button type="button" class="ak-toggle-btn" id="ak-toggle-btn">키워드 더 보기</button>
+    </div>
+
+    <script>
+      (function () {
+        var phoneHref = "tel:010-7714-3650";
+        var initialShowCount = 60;
+
+        var keywordGroups = {
+          "1~100": "파주 싱크대 물안내려갈때, 파주시 하수구막힘, 파주시 싱크대막힘, 파주시 하수구뚫음, 파주시 싱크대뚫음, 파주시 하수구뚫는곳, 파주시 싱크대뚫는곳, 파주시 하수구역류, 파주시 싱크대역류, 파주시 변기막힘, 파주시 화장실막힘, 파주시 고압세척, 파주시 배관내시경, 파주시 24시하수구, 파주시 하수구업체, 파주시 배관업체, 파주시 누수탐지, 파주시 트랩시공, 파주시 악취차단, 파주시 식당하수구, 파주 싱크대 뚫는 비용, 파주 하수구 뚫음 가격, 파주 배관업체 추천, 파주 맘카페 하수구, 파주 싱크대 고압세척 비용, 파주 배관내시경 비용, 파주 누수탐지 출장비, 파주 변기 뚫는 비용, 파주 하수구 출장비, 파주 싱크대 견적, 파주 배관 수리 후기, 파주 하수구 업체 후기, 파주 싱크대 뚫음 후기, 파주 야간 하수구 출장비, 파주 주말 배관 수리비, 파주 아파트 배관 청소 비용, 파주 빌라 하수구 뚫음 가격, 파주 트랩 설치 비용, 파주 배관 교체 견적, 파주 싱크대 하수구 냄새, 파주 하수구 냄새 없애는법, 파주 싱크대 악취 원인, 파주 화장실 하수구 벌레, 파주 하수구 초파리 원인, 파주 싱크대 트랩 추천, 파주 악취차단 트랩 시공, 파주 하수구 역류 냄새, 파주 주방 냄새 역류, 파주 욕실 냄새 제거, 파주 베란다 하수구 물고임, 파주 베란다 배수구 역류, 파주 세탁실 하수구 막힘, 파주 세탁기 배수구 역류, 파주 세탁기 물넘침, 파주 우수관 막힘 원인, 파주 빗물받이 역류, 파주 세탁실 냄새 차단, 파주 빌라 베란다 물넘침, 파주 옥상 배수구 막힘, 파주 화장실 하수구 머리카락 막힘, 파주 욕실 바닥 물고임, 파주 욕실 배수구 역류, 파주 세면대 물안내려감, 파주 세면대 머리카락 제거, 파주 샤워실 배수구 막힘, 파주 변기 물안내려감, 파주 변기 역류 원인, 파주 소변기 막힘, 파주 욕조 배수구 막힘, 파주 화장실 바닥 물안빠짐, 파주 화장실 물넘침, 파주 주방 싱크대 막힘, 파주 싱크대 호스 빠짐, 파주 싱크대 거름망 역류, 파주 싱크대 거품 역류, 파주 싱크대 소리남, 파주 싱크대 끄덕거림, 파주 설거지물 안빠짐, 파주 싱크대 배수통 청소, 파주 싱크대 주름관 교체, 파주 싱크대 아랫집 물샘, 파주 싱크대 하부장 물고임, 파주 배수구 실리콘 마감, 파주 하수구 커버 교체, 파주 배수구 봉수, 파주 음식물처리기 막힘, 파주 기름 굳음 해결, 파주 배관 교체 수리, 파주 하수구 준설업체, 파주 배수관 역류 수리, 파주 싱크대 뚫기 업체, 파주 화장실 배관 청소, 파주 배수구 냄새 차단제, 파주 24시 하수구, 파주 야간 싱크대 뚫음, 파주 주말 배관 출장, 파주 긴급 하수구, 파주 밤늦게 싱크대 막힘, 파주 저녁 하수구 역류, 파주 일요일 배관 수리",
+          "101~200": "운정신도시 하수구막힘, 운정신도시 싱크대막힘, 운정신도시 하수구뚫음, 운정신도시 역류, 운정신도시 고압세척, 와동 하수구막힘_파주, 목동동 하수구막힘, 동패동 하수구막힘, 동패동 싱크대막힘, 동패동 역류, 야당동 하수구막힘, 야당동 싱크대막힘, 야당동 역류, 야당역 식당하수구, 운정역 싱크대막힘, 금촌동 하수구막힘, 금촌동 싱크대막힘, 금촌동 하수구뚫음, 금촌동 역류, 금촌동 고압세척, 금촌역 하수구막힘, 금릉역 싱크대막힘, 교하동 하수구막힘, 교하동 싱크대막힘, 교하동 하수구뚫음, 교하동 고압세척, 문산읍 하수구막힘, 문산읍 싱크대막힘, 문산읍 하수구뚫음, 문산읍 역류, 문산읍 고압세척, 조리읍 하수구막힘, 조리읍 싱크대막힘, 조리읍 하수구뚫음, 조리읍 고압세척, 봉일천 배관청소, 법원읍 하수구막힘, 법원읍 싱크대막힘, 파주읍 하수구막힘, 파주읍 싱크대막힘, 광탄면 하수구막힘, 광탄면 싱크대막힘, 탄현면 하수구막힘, 탄현면 싱크대막힘, 헤이리마을 식당하수구, 출판단지 배관청소, 파주LCD산업단지 배관, 당동산업단지 하수구, 적성면 하수구막힘, 파평면 하수구막힘, 장단면 하수구막힘, 진동면 하수구막힘, 월롱면 하수구막힘, 월롱역 하수구막힘, 다율동 하수구막힘, 산내마을 싱크대막힘, 한빛마을 하수구막힘, 가람마을 배관청소, 해솔마을 싱크대막힘, 별하람마을 하수구막힘, 파주시청 주변 배관, 파주 공휴일 하수구 뚫는곳, 파주 명절 싱크대 막힘, 파주 당일 출장 배관, 파주 빠른 하수구 출동, 파주 새벽 화장실 역류, 파주 퇴근 후 싱크대 수리, 파주 급한 하수구 막힘, 파주 응급 배관 출장, 파주 오늘 바로 뚫는곳, 파주 당일 수리, 파주 야간 출장 가능, 파주 주말 긴급 배관, 파주 24시간 상담, 파주 아파트 싱크대 막힘, 파주 아파트 공용배관 역류, 파주 아파트 횡주관 막힘, 파주 아파트 싱크대 고압세척, 파주 아파트 화장실 바닥 누수, 파주 구축 아파트 배관, 파주 신축 아파트 냄새, 파주 오피스텔 싱크대 역류, 파주 주상복합 하수구 막힘, 파주 관리실 배관 문의, 파주 단지 내 하수구 업체, 파주 아파트 베란다 물고임, 파주 아파트 세면대 막힘, 파주 아파트 변기 역류, 파주 아파트 배관 내시경, 파주 아파트 출장비, 파주 빌라 하수구 역류, 파주 빌라 싱크대 물안내려감, 파주 반지하 하수구 역류, 파주 다가구주택 배관 막힘, 파주 단독주택 하수구 뚫음, 파주 마당 우수관 막힘, 파주 빌라 공용하수구 청소, 파주 주택 동파 배관 수리, 파주 구옥 싱크대 배관 교체, 파주 빌라 1층 싱크대 역류",
+          "201~300": "파주 빌라 화장실 누수, 파주 주택 정화조 역류, 파주 빌라 하수구 고압세척, 파주 원룸 싱크대 막힘, 파주 원룸 화장실 역류, 파주 주택 수도배관 누수, 파주 빌라 옥상 배수구, 파주 낡은 배관 교체, 파주 주택 24시 하수구, 파주 빌라 배관 업체, 파주 하수구 고압세척, 파주 싱크대 배관 내시경, 파주 하수구 스케일링, 파주 플렉스샤프트 청소, 파주 배관 CCTV 검사, 파주 횡주관 세척, 파주 기름때 제거 세척, 파주 스케일링 비용, 파주 내시경 촬영 후기, 파주 배관 막힘 원인 진단, 파주 누수탐지기 검사, 파주 청음식 누수탐지, 파주 가스식 누수탐지, 파주 하수관 세척 장비, 파주 싱크대 배관 교체, 파주 PVC 배관 수리, 파주 주철관 고압세척, 파주 배관 보온 시공, 파주 하수구 준설차, 파주 배관 수리 보증, 파주 식당 싱크대 막힘, 파주 고깃집 하수구, 파주 카페 싱크대 역류, 파주 학원 화장실 막힘, 파주 상가 공용배관 세척, 파주 그리스트랩 청소 비용, 파주 유수분리기 청소, 파주 상가 기름때 고압세척, 파주 식당 배수구 냄새, 파주 업소용 싱크대 뚫음, 파주 상가 1층 하수구 역류, 파주 음식점 배관 관리, 파주 정기 배관 세척, 파주 상가 화장실 변기 막힘, 파주 프랜차이즈 배관 수리, 파주 구내식당 하수구, 파주 상가 누수 탐지, 파주 상가 야간 세척, 파주 상가 24시 배관, 파주 상가 하수구, 파주 푸르지오 싱크대 막힘, 파주 자이 하수구 역류, 파주 e편한세상 배관청소, 파주 힐스테이트 하수구, 파주 롯데캐슬 배관수리, 파주 더샵 싱크대막힘, 파주 한빛마을 싱크대, 파주 운정센트럴푸르지오 하수구, 파주 초롱꽃마을 배관세척, 파주 힐스테이트운정 싱크대, 동패동 변기막힘, 동패동 화장실막힘, 야당동 변기막힘, 야당동 화장실막힘, 금촌동 변기막힘, 금촌동 화장실막힘, 교하동 변기막힘, 교하동 화장실막힘, 문산읍 변기막힘, 조리읍 변기막힘, 파주 주방배수구뚫음, 파주 욕실배수구막힘, 파주 바닥배수구역류, 파주 세면대막힘, 파주 소변기막힘, 파주 우수관청소, 파주 맨홀준설, 파주 배관세척업체, 파주 하수구뚫는비용, 파주 싱크대막힘해결, 파주 하수구막힘해결, 파주 배관누수수리, 파주 하수구악취제거, 파주 역류방지트랩, 파주 주름관수리, 파주 배관교체업체, 파주 24시배관수리, 파주 당일하수구, 파주 출장배관업체, 파주 긴급싱크대, 파주 야간배관업체, 파주 주말하수구, 파주 관로탐사"
+        };
+
+        var groupNames = Object.keys(keywordGroups);
+        var parsed = {};
+        var all = [];
+        var seen = {};
+
+        for (var i = 0; i < groupNames.length; i++) {
+          var g = groupNames[i];
+          var items = keywordGroups[g].split(",").map(function (s) { return s.trim(); }).filter(Boolean);
+          parsed[g] = items;
+          for (var j = 0; j < items.length; j++) {
+            if (!seen[items[j]]) {
+              seen[items[j]] = true;
+              all.push(items[j]);
+            }
+          }
+        }
+
+        var filterBar = document.getElementById("ak-filter-bar");
+        var listEl = document.getElementById("ak-keyword-list");
+        var toggleWrap = document.getElementById("ak-toggle-wrap");
+        var toggleBtn = document.getElementById("ak-toggle-btn");
+        var current = "all";
+        var expanded = false;
+
+        var tabs = '<button type="button" class="ak-tab-btn active" data-group="all">전체 보기 (' + all.length + ')</button>';
+        for (var k = 0; k < groupNames.length; k++) {
+          tabs += '<button type="button" class="ak-tab-btn" data-group="' + groupNames[k] + '">' + groupNames[k] + '</button>';
+        }
+        filterBar.innerHTML = tabs;
+
+        function render(group) {
+          current = group;
+          var list = group === "all" ? all : (parsed[group] || []);
+          var html = "";
+          for (var idx = 0; idx < list.length; idx++) {
+            var kw = list[idx];
+            var hidden = (group === "all" && !expanded && idx >= initialShowCount) ? " ak-hidden-kw" : "";
+            html += '<a href="' + phoneHref + '" class="ak-kw-item' + hidden + '" title="' + kw + ' 전화 상담">#' + kw + '</a>';
+          }
+          listEl.innerHTML = html;
+
+          if (group === "all" && list.length > initialShowCount) {
+            toggleWrap.style.display = "block";
+            toggleBtn.textContent = expanded ? "키워드 접기" : "키워드 더 보기 (전체 " + list.length + "개)";
+          } else {
+            toggleWrap.style.display = "none";
+          }
+        }
+
+        filterBar.addEventListener("click", function (e) {
+          var btn = e.target.closest(".ak-tab-btn");
+          if (!btn) return;
+          var btns = filterBar.querySelectorAll(".ak-tab-btn");
+          for (var i = 0; i < btns.length; i++) btns[i].classList.remove("active");
+          btn.classList.add("active");
+          render(btn.getAttribute("data-group"));
+        });
+
+        toggleBtn.addEventListener("click", function () {
+          expanded = !expanded;
+          render(current);
+        });
+
+        render("all");
+      })();
+    </script>
+  </section>
+</body>
+</html>
